@@ -167,13 +167,13 @@ deno run -A jsr:@std/http/file-server .
 
 Nothing is faked: the page renders through this package's own `icon()` factory, so
 every SVG it shows is byte-for-byte what the published function returns. Built with
-[`@marianmeres/vanilla`](https://jsr.io/@marianmeres/vanilla),
-[`@marianmeres/design-tokens`](https://jsr.io/@marianmeres/design-tokens) and
-[`@marianmeres/deno-build`](https://jsr.io/@marianmeres/deno-build).
+[`@marianmeres/vanilla`](https://github.com/marianmeres/vanilla),
+[`@marianmeres/design-tokens`](https://github.com/marianmeres/design-tokens) and
+[`@marianmeres/deno-build`](https://github.com/marianmeres/deno-build).
 
 ## MCP tools
 
-The repository carries an `mcp.ts` for [@marianmeres/mcp-server](https://jsr.io/@marianmeres/mcp-server),
+The repository carries an `mcp.ts` for [@marianmeres/mcp-server](https://github.com/marianmeres/mcp-server),
 so a coding agent can look an icon up instead of guessing a name that does not exist:
 
 | Tool                 | Does                                                                            |

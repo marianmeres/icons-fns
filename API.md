@@ -456,7 +456,7 @@ interface SearchIconsOptions {
 ## MCP tools
 
 `mcp.ts` exports a `tools: McpToolDefinition[]` array for
-[@marianmeres/mcp-server](https://jsr.io/@marianmeres/mcp-server), giving an agent the same
+[@marianmeres/mcp-server](https://github.com/marianmeres/mcp-server), giving an agent the same
 lookup the `./search` entry point gives a program. Every handler returns a JSON string.
 It lives in the repository only — it is excluded from the published package, so the
 release pulls in no dependencies.
